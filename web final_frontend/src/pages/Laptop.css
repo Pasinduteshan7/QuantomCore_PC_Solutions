@@ -1,0 +1,159 @@
+.laptops-page {
+  background-color: #fff;
+  min-height: 100vh;
+  padding: 60px 0;
+}
+
+.container {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 16px;
+}
+
+.page-title {
+  font-size: 2.5rem;
+  font-weight: bold;
+  text-align: center;
+  margin-bottom: 48px;
+}
+
+/* Category Buttons */
+.category-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+  margin-bottom: 32px;
+   color: rgb(9, 9, 9);
+}
+
+.category-btn {
+  border: 1px solid #ccc;
+  padding: 6px 14px;
+  background: transparent;
+  cursor: pointer;
+  border-radius: 4px;
+  transition: all 0.3s ease;
+   color: rgb(9, 9, 9)
+}
+.category-btn:hover {
+  background-color: #d32f2f;
+  color: white;
+}
+
+/* Product Grid */
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 16px;
+}
+
+.product-card {
+  position: relative;
+  background: white;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  overflow: hidden;
+  transition: box-shadow 0.3s ease;
+}
+.product-card:hover {
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+/* Badges */
+.badge {
+  position: absolute;
+  padding: 4px 8px;
+  font-size: 10px;
+  font-weight: bold;
+  color: white;
+  border-radius: 4px;
+  z-index: 1;
+}
+.badge.discount { background-color: #4caf50; top: 8px; left: 8px; }
+
+.badge.category { background-color: #1976d2; top: 36px; left: 8px; }
+
+/* Product Image */
+.product-image {
+  width: 100%;
+  height: 130px;
+  object-fit: cover;
+  margin-bottom: 12px;
+}
+
+/* Product Info */
+.product-info {
+  padding: 0 12px 12px;
+}
+
+.brand {
+  font-size: 10px;
+  text-transform: uppercase;
+  color: #666;
+}
+
+.product-name {
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1.3;
+  margin: 4px 0;
+}
+
+.specs {
+  font-size: 11px;
+  color: #555;
+}
+
+.original-price {
+  font-size: 12px;
+  color: #999;
+  text-decoration: line-through;
+}
+
+.price {
+  font-size: 14px;
+  font-weight: bold;
+  color: #d32f2f;
+}
+
+/* Item Code Button */
+.Addtocart-btn {
+  width: 100%;
+  background-color: #d32f2f;
+  color: white;
+  border: none;
+  padding: 6px;
+  font-size: 12px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+.Addtocart-btn:hover {
+  background-color: #b71c1c;
+}
+
+/* Contact Section */
+.contact-section {
+  text-align: center;
+  margin-top: 48px;
+}
+.contact-section p {
+  color: #555;
+  margin-bottom: 16px;
+}
+.contact-btn {
+  background-color: #d32f2f;
+  color: white;
+  border: none;
+  padding: 10px 24px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+.contact-btn:hover {
+  background-color: #b71c1c;
+}
+.item-code {
+  font-size: 11px;
+  color: #666;
+  margin-top: 4px;
+}

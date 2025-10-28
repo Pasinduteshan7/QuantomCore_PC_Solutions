@@ -1,0 +1,148 @@
+.login-page {
+  min-height: 100vh;
+  background: #f3f4f6;
+  padding: 4rem 0;
+}
+
+.login-container {
+  max-width: 450px;
+  margin: auto;
+  padding: 0 1rem;
+}
+
+.card {
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.card-content {
+  padding: 2rem;
+}
+
+.text-center {
+  text-align: center;
+}
+
+.title {
+  font-size: 1.8rem;
+  font-weight: bold;
+  margin-bottom: 0.5rem;
+    color: #000000;
+}
+
+.subtitle {
+  color: #666;
+}
+
+.form {
+  margin-top: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.2rem;
+}
+
+.grid-2 {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1rem;
+  color: #000000;
+}
+
+input {
+  width: 100%;
+  padding: 0.6rem;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+label {
+  font-weight: 500;
+  margin-bottom: 0.3rem;
+  display: block;
+   color: #333;      /* dark text for visibility */
+  font-size: 1rem;
+}
+
+.link {
+  color: #dc2626;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.link:hover {
+  text-decoration: underline;
+}
+
+.btn-primary {
+  background: #dc2626;
+  color: white;
+  padding: 0.8rem;
+  border: none;
+  border-radius: 6px;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+.btn-primary:hover {
+  background: #b91c1c;
+}
+
+.switch-text {
+  margin-top: 1rem;
+}
+
+.divider {
+  margin-top: 2rem;
+  position: relative;
+  text-align: center;
+}
+
+.divider::before {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 0;
+  width: 100%;
+  height: 1px;
+  background: #ddd;
+}
+
+.divider span {
+  position: relative;
+  background: white;
+  padding: 0 0.5rem;
+  color: #666;
+}
+
+.btn-outline {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  padding: 0.8rem;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  background: white;
+  cursor: pointer;
+}
+
+.btn-outline:hover {
+  background: #f9f9f9;
+}
+
+.terms {
+  margin-top: 2rem;
+  font-size: 0.85rem;
+  color: #666;
+}
+
+.mt-20 {
+  margin-top: 1.25rem;
+}
+.icon {
+  width: 20px;
+  height: 20px;
+  vertical-align: middle;
+  margin-right: 8px;
+}
